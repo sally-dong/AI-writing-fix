@@ -17,35 +17,37 @@ expand the scope, or resolve decisions the author has left open.
 
 ## Procedure
 
-1. **Extract the claims.** Read the passage once and list only the facts,
+1. **Read for meaning.** Identify the intended audience and extract the facts,
    numbers, reasoning, decisions, open questions, and genuine caveats it contains
-   — ignore how it's phrased.
-2. **Rewrite from those claims and their relationships.** Lead with the answer
-   or main point, then explain the reasoning and details the reader needs.
-   Rebuild unclear sentences rather than rearranging their wording. If a
-   necessary fact or connection is missing from the source, identify the gap
-   instead of inventing an explanation.
-3. **Interrogate every clause you're tempted to add back**: "what does this
-   help the reader understand?" Keep clauses that add information or explain
-   a necessary connection. Cut reassurance tags, restated negations, and
-   throat-clearing that do neither.
-4. **Check the draft against the sections below.** Use General writing tells
-   to remove padding and Technical writing clarity to repair explanations.
-   State the conclusion, explain how the details support it, and attach
-   qualifications to the claims they limit.
-5. **Do not cut information.** Real caveats, genuine uncertainty ("we have not
-   verified X"), numbers, and load-bearing contrasts stay. The goal is zero
-   content-free padding, not zero hedging — a sentence that changes what the
-   reader should do or believe is not padding even if it's a hedge.
-6. **Do not over-correct into terseness that loses meaning.** Cutting a filler
-   clause should never cut the one fact in the sentence. When in doubt, keep
-   the fact and cut the wrapper around it.
+   before deciding what to change.
+2. **Identify issues before rewriting.** Review the original against every item
+   in General writing tells and Technical writing clarity. Identify all
+   applicable issues, noting the affected passage, the relevant item, and the
+   correction needed. Check for missing explanations as well as removable
+   padding. Use this diagnosis to guide the rewrite; keep it internal unless
+   the user asks for an assessment or edit list.
+3. **Rewrite to address the identified issues.** Lead with the answer or main
+   point, then explain the reasoning and details the reader needs. Rebuild
+   unclear sentences rather than rearranging their wording. Attach
+   qualifications to the claims they limit. If a necessary fact or connection
+   is missing from the source, identify the gap instead of inventing an
+   explanation. For each added clause, ask what it helps the reader understand.
+4. **Check the revision again.** Review it against the full list, confirm that
+   the identified issues were addressed, and check for issues introduced by
+   the rewrite. Compare it with the source to ensure facts, numbers, intent,
+   uncertainty, and meaningful contrasts remain intact. Fix remaining issues
+   and recheck the affected passages before returning the text.
+
+Throughout the pass, preserve real caveats and genuine uncertainty ("we have
+not verified X"). A sentence that changes what the reader should do or believe
+is not padding even if it is a hedge. Do not over-correct into terseness that
+loses meaning: keep the fact and cut the wrapper around it.
 
 ## General writing tells
 
-Each entry: the pattern, why it's empty, a fix, and before/after examples.
-"Empty" means: removing the clause loses no information, useful qualification,
-or explanation the reader needs.
+Apply these patterns with editorial judgment. They are not blanket bans or
+evidence of AI authorship. Preserve useful contrasts, parallelism, precise
+technical language, and the author's voice.
 
 ### 1. Throat-clearing meta-commentary
 
@@ -64,6 +66,17 @@ can serve the same function.
   works."
 - After: "Promotion works like this: [explanation]."
 
+The same problem occurs in staged questions, headings that describe the
+explanation, and repeated chapter previews. Keep navigation that helps the
+reader; remove announcements that delay or repeat the content.
+
+- Before: "What the bound says" followed by a paragraph explaining the bound.
+- After: use a heading naming the quantity bounded or the result established.
+
+- Before: an opening roadmap, a closing recap, and a preview all announce the
+  next chapter's analysis of forecast error.
+- After: keep the navigation needed at that point; remove duplicate previews.
+
 ### 2. Restated transitions
 
 "This means that," "In other words," "Put simply" — followed by a rewording
@@ -75,13 +88,31 @@ of the previous sentence rather than a new fact.
   are not comparable." (merge — the second clause is new information, so
   keep it, but as one sentence, not a restart)
 
-### 3. Summary-of-summary closers
+Trailing phrases can also imply a connection without explaining one.
+
+- Before: "The error decreases, underscoring the method's promise."
+- After: state the decrease and its conditions. Explain a practical consequence
+  if the source establishes one; otherwise remove the evaluative ending.
+
+### 3. Redundant summaries and caveats
 
 "In conclusion," "Overall," "To summarize," "All in all" — at the end of a
 passage short enough that the reader hasn't lost the thread.
 
 - Before: "...In conclusion, the harness now supports recursive promotion."
 - After: delete the closer; end on the last real sentence.
+
+Check nearby paragraphs, callout boxes, and takeaways for the same repetition.
+Keep a repeated caveat when it is needed to interpret a separate claim.
+
+- Before: a paragraph recommends two baseline methods and reporting their
+  tuning settings; a box immediately repeats the same advice.
+- After: keep the advice once, in the form that makes it easiest to use.
+
+- Before: a result is qualified as applying only to prediction error, followed
+  shortly by another warning that it does not establish coefficient accuracy.
+- After: state the limitation once alongside the result, unless the second
+  mention qualifies a different claim.
 
 ### 4. Unnecessary contrasts
 
@@ -92,6 +123,7 @@ or would reasonably assume.
 
 - Before: "There is one venv, not one per generation."
 - After: "One venv serves every generation."
+
 - Before: "This is a subtraction task, not a rewording task."
 - After: keep this contrast only if the task really is limited to subtraction
   and the reader would otherwise assume rewording. Test: would a reader
@@ -101,6 +133,13 @@ or would reasonably assume.
   architecture."
 - After: "This changes the architecture: [specifics]." Keep the contrast only
   if the reader was told or would reasonably assume this was just a bug fix.
+
+Avoid staging an ordinary explanation as a misconception followed by a reveal.
+
+- Before: "Ridge is usually presented as a fix for collinearity. That account
+  misses the real story."
+- After: explain the relevant property of ridge directly. Keep the correction
+  only when that prior account matters to the reader's question.
 
 ### 5. Reassurance tags
 
@@ -139,16 +178,49 @@ consequence.
 - After: "Removing this component breaks the promotion gate." (state the
   consequence, or delete the sentence if there is none worth stating)
 
-### 8. Decorative triads (rule of three)
+Approving labels and claims of importance need the same scrutiny.
 
-Three adjectives or clauses stacked for rhythm, where one plain word would do.
+- Before: "These are honest constants."
+- After: specify the mathematical property intended, if established; remove
+  the approving label if it adds no defined meaning.
+
+- Before: "This finding is a breakthrough."
+- After: state the contribution and the evidence for it.
+
+### 8. Decorative lists and symmetry
+
+Adjectives, clauses, or lessons arranged for rhythm or a convenient count,
+where the structure adds no meaning. Triads are one common form.
 
 - Before: "We want clean, scientific, and imperative language."
 - After: "We want scientific, imperative language." — or, if all three
   genuinely name different properties, keep them, but verify each one is
   doing distinct work rather than restating the others.
 
-### 9. Bold-for-drama
+- Before: "Four facts stand out," when one finding has been split into four
+  overlapping statements.
+- After: state the finding once. Keep a numbered list when its items are
+  distinct and the numbering helps the reader.
+
+- Before: "Attention recalls the context; the MLP recalls its training."
+- After: describe each mechanism with its qualifications. Keep the parallel
+  phrasing only if it accurately represents both mechanisms.
+
+### 9. Slogan headings and unnecessary branding
+
+Headings and procedure names that add punchiness or managerial branding without
+identifying the actual result or action. Use a description that tells the
+reader what the section covers. Preserve established technical names.
+
+- Before: "Structure beats tuning."
+- After: name the structural choice, tuning method, and comparison established
+  in the section, without broadening the finding.
+
+- Before: "The Spectrum-First Performance Playbook."
+- After: "Assessing performance using the spectrum," if that describes the
+  procedure.
+
+### 10. Bold-for-drama
 
 Bolding words for emphasis rather than to mark a defined term, a warning, or a
 table header. If every paragraph has bold phrases, none of them stand out.
@@ -157,12 +229,17 @@ table header. If every paragraph has bold phrases, none of them stand out.
 - After: "One venv serves every generation." (if it's genuinely worth
   flagging, bold the one term that matters, not both halves of the sentence)
 
-### 10. Anthropomorphized systems
+### 11. Anthropomorphized systems
 
-Code or systems described as having intentions, beliefs, or desires.
+Code, systems, estimators, or mathematical objects described as having
+intentions, beliefs, or desires.
 
 - Before: "The function wants to retry before giving up."
 - After: "The function retries three times before raising."
+
+- Before: "This direction wants unlimited shrinkage."
+- After: state the condition under which the optimum occurs at infinite
+  shrinkage, if that is what the calculation establishes.
 
 ## Technical writing clarity
 
@@ -197,6 +274,20 @@ strength and scope of a claim to the evidence available in the source.
 "Participants preferred shorter answers" does not establish that shorter
 answers improved comprehension. If the draft makes a claim its evidence does
 not support, identify the gap rather than making the claim sound more certain.
+
+Replace vague appeals to authority with a specific source and the claim it
+supports. Do not imply that a source has been verified when it has not.
+
+- Before: "Experts agree that this method works best."
+- After: identify the source, comparison, and conditions supporting the claim;
+  if these are unavailable, flag the unsupported assertion.
+
+Do not turn a limited result into a general admonition.
+
+- Before: a calculation under one set of conditions is followed by "The lesson
+  is to stop spending on computation."
+- After: state what additional computation did under those conditions, keeping
+  the conclusion within the scope of the result.
 
 ### 5. Connect choices to the question
 
@@ -316,5 +407,7 @@ Unless told otherwise:
 - Preserve the original structure (headings, lists) unless the
   structure itself is padding (e.g., a three-item list that's one fact stretched
   three ways).
-- If a passage is already clean, say so briefly and leave it alone — don't
-  manufacture edits to look thorough.
+
+**If a passage is already clean, say so briefly and leave it alone — don't manufacture edits to look thorough.**
+
+
