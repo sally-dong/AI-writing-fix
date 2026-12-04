@@ -12,13 +12,12 @@ Examples for the matching items in [SKILL.md](../SKILL.md).
 - [6. Reassurance tags](#6-reassurance-tags)
 - [7. Unnecessary hedging and hedge stacks](#7-unnecessary-hedging-and-hedge-stacks)
 - [8. Empty intensifiers](#8-empty-intensifiers)
-- [9. Decorative lists and symmetry](#9-decorative-lists-and-symmetry)
-- [10. Slogan headings and unnecessary branding](#10-slogan-headings-and-unnecessary-branding)
-- [11. Formatting for drama rather than clarity](#11-formatting-for-drama-rather-than-clarity)
-- [12. Em dashes as rhetorical punctuation](#12-em-dashes-as-rhetorical-punctuation)
-- [13. Corporate verbs and nominalizations](#13-corporate-verbs-and-nominalizations)
-- [14. Decorative metaphors](#14-decorative-metaphors)
-- [15. Anthropomorphism](#15-anthropomorphism)
+- [9. Corporate verbs and nominalizations](#9-corporate-verbs-and-nominalizations)
+- [10. Decorative metaphors](#10-decorative-metaphors)
+- [11. Anthropomorphism](#11-anthropomorphism)
+- [12. Decorative lists and symmetry](#12-decorative-lists-and-symmetry)
+- [13. Slogan headings and unnecessary branding](#13-slogan-headings-and-unnecessary-branding)
+- [14. Formatting for drama rather than clarity](#14-formatting-for-drama-rather-than-clarity)
 
 ## 1. Throat-clearing meta-commentary
 
@@ -145,7 +144,35 @@ consequence.
 - Before: "Great question! I'm genuinely excited to unpack this powerful idea."
 - After: answer the question directly.
 
-## 9. Decorative lists and symmetry
+## 9. Corporate verbs and nominalizations
+
+- Before: "We leverage the cache to facilitate the acceleration of lookups."
+- After: "We use the cache to speed up lookups."
+
+- Before: "The team performed an evaluation of the model."
+- After: "The team evaluated the model."
+
+## 10. Decorative metaphors
+
+- Before: "A dial worth turning."
+- After: "A parameter worth varying."
+
+- Before: "This point earns its keep."
+- After: "This point still matters."
+
+## 11. Anthropomorphism
+
+- Before: "The door doesn't want to close."
+- After: "The door does not close."
+
+- Before: "The function wants to retry before giving up."
+- After: "The function retries before stopping."
+
+- Before: "This direction wants unlimited shrinkage."
+- After: state the condition under which the optimum occurs at infinite
+  shrinkage, if that is what the calculation establishes.
+
+## 12. Decorative lists and symmetry
 
 - Before: "The sample is small. The estimate is noisy. The ranking is unstable."
 - After: "The small sample makes the estimate noisy, so the ranking is
@@ -165,7 +192,7 @@ consequence.
 - After: describe each mechanism with its qualifications. Keep the parallel
   phrasing only if it accurately represents both mechanisms.
 
-## 10. Slogan headings and unnecessary branding
+## 13. Slogan headings and unnecessary branding
 
 - Before: "Structure beats tuning."
 - After: name the structural choice, tuning method, and comparison established
@@ -175,41 +202,8 @@ consequence.
 - After: "Assessing performance using the spectrum," if that describes the
   procedure.
 
-## 11. Formatting for drama rather than clarity
+## 14. Formatting for drama rather than clarity
 
 - Before: "There is **one venv**, not **one per generation**."
 - After: "One venv serves every generation." (if it's genuinely worth
   flagging, bold the one term that matters, not both halves of the sentence)
-
-## 12. Em dashes as rhetorical punctuation
-
-- Before: "The run stopped—the disk was full."
-- After: "The run stopped because the disk was full."
-
-## 13. Corporate verbs and nominalizations
-
-- Before: "We leverage the cache to facilitate the acceleration of lookups."
-- After: "We use the cache to speed up lookups."
-
-- Before: "The team performed an evaluation of the model."
-- After: "The team evaluated the model."
-
-## 14. Decorative metaphors
-
-- Before: "A dial worth turning."
-- After: "A parameter worth varying."
-
-- Before: "This point earns its keep."
-- After: "This point still matters."
-
-## 15. Anthropomorphism
-
-- Before: "The door doesn't want to close."
-- After: "The door does not close."
-
-- Before: "The function wants to retry before giving up."
-- After: "The function retries before stopping."
-
-- Before: "This direction wants unlimited shrinkage."
-- After: state the condition under which the optimum occurs at infinite
-  shrinkage, if that is what the calculation establishes.

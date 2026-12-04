@@ -149,7 +149,30 @@ celebratory reactions that add nothing to the explanation.
 State a specific property, use, contribution, or consequence when the source
 establishes one; otherwise remove the unsupported appraisal.
 
-### 9. Decorative lists and symmetry
+### 9. Corporate verbs and nominalizations
+
+Replace inflated corporate-register verbs with the specific action intended.
+Check "leverage," "underscore," and "reflect": they often conceal a simpler
+verb or an unexplained inference. Preserve established technical meanings.
+
+Replace unnecessary nominalizations (actions turned into nouns) with verbs,
+and name the actor when known. Keep nouns that name the actual concept under
+discussion, such as regularization or a probability distribution.
+
+### 10. Decorative metaphors
+
+Replace metaphors that decorate a statement or introduce misleading
+associations. State the literal meaning when it is equally clear. Keep an
+analogy when it explains an unfamiliar idea and its limits are clear.
+
+### 11. Anthropomorphism
+
+Inanimate objects, processes, or abstract concepts described as having
+intentions, beliefs, desires, or emotions. This includes code, systems,
+estimators, and mathematical objects. Describe their actual behavior,
+properties, or constraints instead.
+
+### 12. Decorative lists and symmetry
 
 Adjectives, clauses, or lessons arranged for rhythm or a convenient count,
 where the structure adds no meaning. Triads are one common form.
@@ -164,13 +187,13 @@ Keep lists whose items convey distinct information and parallel phrasing that
 accurately represents the relationships. Explain a causal connection only
 when the source establishes it.
 
-### 10. Slogan headings and unnecessary branding
+### 13. Slogan headings and unnecessary branding
 
 Headings and procedure names that add punchiness or managerial branding without
 identifying the actual result or action. Use a description that tells the
 reader what the section covers. Preserve established technical names.
 
-### 11. Formatting for drama rather than clarity
+### 14. Formatting for drama rather than clarity
 
 Flag bolding when it adds drama or distracts from what matters. Bold can help
 readers notice important instructions, conclusions, warnings, or defined terms,
@@ -180,36 +203,6 @@ an important sentence can reasonably be bold in full.
 Use lists for distinct items or ordered steps, headings for topic changes, and
 emphasis for information the reader needs to locate. Add structure when a dense
 passage needs it. Respect requests for minimal formatting.
-
-### 12. Em dashes as rhetorical punctuation
-
-Avoid em dashes in rewritten prose. Use a comma, colon, parentheses, or a
-separate sentence according to the relationship between the clauses. Do not
-replace every dash with the same punctuation or turn each aside into a punchy
-fragment. Preserve punctuation inside exact quotations.
-
-### 13. Corporate verbs and nominalizations
-
-Replace inflated corporate-register verbs with the specific action intended.
-Check "leverage," "underscore," and "reflect": they often conceal a simpler
-verb or an unexplained inference. Preserve established technical meanings.
-
-Replace unnecessary nominalizations (actions turned into nouns) with verbs,
-and name the actor when known. Keep nouns that name the actual concept under
-discussion, such as regularization or a probability distribution.
-
-### 14. Decorative metaphors
-
-Replace metaphors that decorate a statement or introduce misleading
-associations. State the literal meaning when it is equally clear. Keep an
-analogy when it explains an unfamiliar idea and its limits are clear.
-
-### 15. Anthropomorphism
-
-Inanimate objects, processes, or abstract concepts described as having
-intentions, beliefs, desires, or emotions. This includes code, systems,
-estimators, and mathematical objects. Describe their actual behavior,
-properties, or constraints instead.
 
 ## Technical writing clarity
 
@@ -238,7 +231,43 @@ it, and attach qualifications to the specific claims they limit. Make the
 connection to the reader's question explicit. Check: could the reader understand
 every individual statement yet still wonder, "What are you trying to tell me?"
 
-### 4. Manage sentence and paragraph density
+### 4. Connect choices to the question
+
+Explain why a proposed method or measure answers the stated question before
+presenting the analysis plan. Distinguish measures that capture different
+things. Explain why an outcome is primary; if no rationale has been established,
+identify the missing rationale rather than supplying one on the author's behalf.
+
+### 5. Explain ideas before compressing them
+
+Explain an idea before using shorthand for it. When choices depend on an
+estimate, state what is being estimated and how it informs those choices.
+Supply those connections from the source; if they are unresolved, make that clear.
+
+### 6. Introduce terms and use them consistently
+
+Introduce terms, documents, and methods before referring to them as established
+parts of the work. Explain what referenced documents contain and what they are
+used for when the reader has not already been told. Explain specialized labels.
+
+Use one term consistently for each concept. Switching terms can suggest
+distinctions that do not exist or hide distinctions that do. If the terms mean
+different things, explain the difference.
+
+### 7. Make abstractions concrete
+
+Explain what the reader should examine or do. For an assessment, identify the
+claim, the evidence that would support it, and how broadly that evidence
+applies. Use an example when it clarifies the distinction.
+
+### 8. Specify the basis of comparisons
+
+State the baseline, measure, and conditions needed to interpret a comparison.
+For numerical changes, distinguish relative changes from percentage-point
+changes when relevant. Do not supply a missing baseline or measurement from
+assumption.
+
+### 9. Manage sentence and paragraph density
 
 Split sentences overloaded with claims, conditions, or asides. Keep each
 qualification with its claim and preserve connections between sentences.
@@ -246,27 +275,7 @@ Start a new paragraph at a distinct step or topic. Removing stock phrases
 alone does not ensure readability; avoid both dense blocks and disconnected
 fragments.
 
-### 5. Connect choices to the question
-
-Explain why a proposed method or measure answers the stated question before
-presenting the analysis plan. Distinguish measures that capture different
-things. Explain why an outcome is primary; if no rationale has been established,
-identify the missing rationale rather than supplying one on the author's behalf.
-
-### 6. Explain relationships between instructions
-
-Explain whether adjacent instructions have a causal relationship, a dependency,
-or an order. A semicolon alone does not establish that connection. Separate
-independent actions; connect dependent actions with the reason or condition
-that links them.
-
-### 7. Explain ideas before compressing them
-
-Explain an idea before using shorthand for it. When choices depend on an
-estimate, state what is being estimated and how it informs those choices.
-Supply those connections from the source; if they are unresolved, make that clear.
-
-### 8. Unpack noun piles
+### 10. Unpack noun piles
 
 Replace strings of nouns with explicit relationships. For counts, specify what
 each measures and its unit rather than making the reader reconstruct several
@@ -278,40 +287,24 @@ before they can understand the claim. Use an explicit subject and verb, and
 add articles or prepositions where needed to show the intended relationships.
 Keep technical terms when their meaning and grammatical role are clear.
 
-### 9. Make abstractions concrete
-
-Explain what the reader should examine or do. For an assessment, identify the
-claim, the evidence that would support it, and how broadly that evidence
-applies. Use an example when it clarifies the distinction.
-
-### 10. Specify the basis of comparisons
-
-State the baseline, measure, and conditions needed to interpret a comparison.
-For numerical changes, distinguish relative changes from percentage-point
-changes when relevant. Do not supply a missing baseline or measurement from
-assumption.
-
-### 11. Introduce terms and use them consistently
-
-Introduce terms, documents, and methods before referring to them as established
-parts of the work. Explain what referenced documents contain and what they are
-used for when the reader has not already been told. Explain specialized labels.
-
-Use one term consistently for each concept. Switching terms can suggest
-distinctions that do not exist or hide distinctions that do. If the terms mean
-different things, explain the difference.
-
-### 12. Make references and modifiers unambiguous
+### 11. Make references and modifiers unambiguous
 
 Replace pronouns with the intended referent when more than one reading is
 plausible. Place conditions and modifiers next to the words or claims they
 qualify so their scope is clear. If the intended meaning cannot be established
 from context, identify the ambiguity instead of guessing.
 
-### 13. Name who does the work
+### 12. Name who does the work
 
 Name who performs an action when responsibility would otherwise be unclear.
 Do not assign responsibility that the source leaves undecided.
+
+### 13. Explain relationships between instructions
+
+Explain whether adjacent instructions have a causal relationship, a dependency,
+or an order. A semicolon alone does not establish that connection. Separate
+independent actions; connect dependent actions with the reason or condition
+that links them.
 
 ### 14. Explain scope additions
 
